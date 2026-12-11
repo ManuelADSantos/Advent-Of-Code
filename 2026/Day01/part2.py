@@ -1,6 +1,6 @@
 # Author: ManuelADSantos
-# Description: Solution for day 1 of the 2026 Advent of Code challenge
-# Date: 11/12/2023
+# Description: Solution for day 1 part 2 of the 2026 Advent of Code challenge
+# Date: 11/12/2026
 
 # ===== Open file
 file = open('example.aoc', 'r')
