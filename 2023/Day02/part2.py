@@ -15,13 +15,13 @@ def get_cubes_game(line):
 
         if(max_set["red"] > max_game["red"]):
             max_game["red"] = max_set["red"]
-        
+
         if(max_set["green"] > max_game["green"]):
             max_game["green"] = max_set["green"]
-        
+
         if(max_set["blue"] > max_game["blue"]):
             max_game["blue"] = max_set["blue"]
-        
+
     return max_game
 
 def get_max_set(set):
@@ -42,7 +42,7 @@ def get_max_set(set):
             draw = draw.split(' ')
             if(int(draw[1]) > max["green"]):
                 max["green"] = int(draw[1])
-            
+
         if("blue" in draw):
             draw = draw.split(' ')
             if(int(draw[1]) > max["blue"]):
@@ -54,7 +54,7 @@ def get_max_set(set):
 # =============== Main Execution ===============
 if __name__ == '__main__':
     # ===== Open file
-    file = open('real_2.txt', 'r')
+    file = open('example2.aoc', 'r')
 
     # ===== Read Lines
     Lines = file.readlines()

@@ -3,7 +3,7 @@
 # Date: 13/12/2023
 
 # ===== Open file
-file = open('real_1.txt', 'r')
+file = open('example1.aoc', 'r')
 
 # ===== Read Lines
 Lines = file.readlines()
@@ -17,7 +17,7 @@ for line in Lines:
     # ===== Get line
     # print(line.strip())
     line = line.strip()
-    
+
     # ===== Get first and last number
     first = True
     first_seen = ''
@@ -35,7 +35,7 @@ for line in Lines:
     # print("First: " + first_seen + " | Last: " + last_seen)
 
     # ===== Add result to sum
-    sum += 10*int(first_seen) + int(last_seen)   
+    sum += 10*int(first_seen) + int(last_seen)
 
 # ===== Show result
 print("The result is " + str(sum))

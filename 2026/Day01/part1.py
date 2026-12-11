@@ -3,7 +3,7 @@
 # Date: 10/12/2023
 
 # ===== Open file
-file = open('example.txt', 'r')
+file = open('example.aoc', 'r')
 
 # ===== Read Lines
 Lines = file.readlines()

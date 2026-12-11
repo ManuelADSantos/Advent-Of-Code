@@ -3,8 +3,8 @@
 # Date: 12/12/2024
 
 # ===== Open file
-# file = open('train.aoc', 'r')
-file = open('input.aoc', 'r')
+# file = open('example.aoc', 'r')
+file = open('example.aoc', 'r')
 
 # ===== Read Lines
 Lines = file.readlines()
@@ -27,19 +27,19 @@ def is_it_safe(report: list, layer: bool)->bool:
             print("(X) Nope")
             global deep
             deep += 1
-            
+
             if deep >= 2:
                 print("*** BOOM ***")
                 return False
             else:
                 return is_it_safe(report[:i] + report[i + 1:], deep) or is_it_safe(report[:i + 1] + report[i + 2:], deep)
-    
+
     print(f"(V) Report all good {report}")
     return True
 
 # ===== Iterate over lines
 for line in Lines:
-    
+
     total += 1
     # Get line
     line = line.strip('\n')

@@ -5,6 +5,7 @@ on:
     branches: [ main ]
     paths:
       - "*/Day*/part*.py"  # solution files, e.g. 2026/Day01/part1.py
+      - ".github/scripts/generate_aoc_svg.py"
   workflow_dispatch:
 
 permissions:

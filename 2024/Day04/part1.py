@@ -3,8 +3,7 @@
 # Date: 11/12/2024
 
 # ===== Open file
-file = open('train.aoc', 'r')
-# file = open('input.aoc', 'r')
+file = open('example.aoc', 'r')
 
 # ===== Read Lines
 Lines = file.readlines()
@@ -21,7 +20,7 @@ print(data)
 for i in range(len(Lines[0])):
     for j in range(len(Lines)):
         data[i][j] = Lines[i][j]
-    
+
 
 
 # ===== Show result

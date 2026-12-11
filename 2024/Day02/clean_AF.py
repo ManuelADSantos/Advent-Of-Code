@@ -1,4 +1,4 @@
-data = [[*map(int, l.split())] for l in open('input.aoc')]
+data = [[*map(int, l.split())] for l in open('example.aoc')]
 
 def good(d, s=0):
     for i in range(len(d)-1):

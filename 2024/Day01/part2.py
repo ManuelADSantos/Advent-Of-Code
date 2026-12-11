@@ -3,8 +3,8 @@
 # Date: 12/12/2024
 
 # ===== Open file
-# file = open('train.aoc', 'r')
-file = open('input.aoc', 'r')
+# file = open('example.aoc', 'r')
+file = open('example.aoc', 'r')
 
 # ===== Read Lines
 Lines = file.readlines()
@@ -22,7 +22,7 @@ for line in Lines:
     # ===== Get line
     line = line.strip('\n')
     line = line.split(' ')
-    
+
     # ===== Save numbers in lists
     list1.append(int(line[0]))
     list2.append(int(line[-1]))

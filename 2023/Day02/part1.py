@@ -11,7 +11,7 @@ def is_game_valid(line):
             continue
         else:
             return False
-        
+
     return True
 
 def is_set_valid(set):
@@ -27,7 +27,7 @@ def is_set_valid(set):
             draw = draw.split(' ')
             if(int(draw[1]) > 13):
                 return False
-            
+
         if("blue" in draw):
             draw = draw.split(' ')
             if(int(draw[1]) > 14):
@@ -39,7 +39,7 @@ def is_set_valid(set):
 # =============== Main Execution ===============
 if __name__ == '__main__':
     # ===== Open file
-    file = open('real_1.txt', 'r')
+    file = open('example1.aoc', 'r')
 
     # ===== Read Lines
     Lines = file.readlines()

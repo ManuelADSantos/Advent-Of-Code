@@ -19,7 +19,7 @@ def get_first(line):
                 # If the string contains a digit
                 if digit in first_seen:
                     return str(digits.index(digit) + 1)
-                    
+
 def get_last(line):
     last_seen = ''
     # Read backward
@@ -40,8 +40,8 @@ def get_last(line):
 
 if __name__ == '__main__':
     # ===== Open file
-    file = open('real_2.txt', 'r')
-    
+    file = open('example2.aoc', 'r')
+
     # ===== Read Lines
     lines = file.readlines()
     lines = [line.strip() for line in lines]

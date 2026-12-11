@@ -3,8 +3,8 @@
 # Date: 11/12/2024
 
 # ===== Open file
-# file = open('train.aoc', 'r')
-file = open('input.aoc', 'r')
+# file = open('example.aoc', 'r')
+file = open('example.aoc', 'r')
 
 # ===== Read Lines
 Lines = file.readlines()
@@ -20,38 +20,38 @@ for line in Lines:
     # Get line
     line = line.strip('\n')
     line = line.split(' ')
-    
+
     # Make sure every line is ascending
     if int(line[0])>int(line[-1]):
         line.reverse()
-        
+
     # If first and last value are equal, forget it (Never happens)
     if int(line[0])>int(line[-1]):
         print("*** BOOM ***")
-        continue    
-    
+        continue
+
     safe = True
     for i in range(len(line)-1):
         x = int(line[i])
         y = int(line[i+1])
         print(f"x:{x}|y:{y} ({y-x})")
-        
+
         # If two equal consecutive values
         if x==y:
             safe = False
             print("*** BOOM ***")
             break
-        
+
         # If difference smaller than 1 or bigger than 3
         if y-x<1 or y-x>3:
             safe = False
             print("*** BOOM ***")
             break
-        
+
     if safe:
         result += 1
-    
+
     print(" ")
-    
+
 # ===== Show result
 print(f"The result is {result} out of {total}")
