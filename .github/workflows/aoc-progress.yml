@@ -3,6 +3,8 @@ name: Update Advent of Code progress
 on:
   push:
     branches: [ main ]
+    paths:
+      - "*/Day*/part*.py"  # solution files, e.g. 2026/Day01/part1.py
   workflow_dispatch:
 
 permissions:

@@ -3,9 +3,6 @@ from pathlib import Path
 # --------------------------
 # Config
 # --------------------------
-# For years with fewer than 25 days (the default is 25)
-days_per_year = {2025: 12}
-
 SIZE = 28
 PADDING = 8
 
@@ -34,10 +31,11 @@ def generate_year_svg(year_dir: Path):
             return "part1"
         return "empty"
 
-    total_days = days_per_year.get(int(year), 25)
+    # Days per event (https://adventofcode.com/events): 25 until 2024, 12 since 2025
+    total_days = 25 if int(year) <= 2024 else 12
 
     # Layout
-    COLS = days_per_year.get(int(year), 25)
+    COLS = total_days
     rows = (total_days + COLS - 1) // COLS
     width = COLS * (SIZE + PADDING) + PADDING
     height = rows * (SIZE + PADDING) + PADDING
