@@ -9,6 +9,16 @@
   },
   "extensions": [
     "ms-python.python"
-  ]
+  ],
+  // Host identity (name/email/editor); VS Code's own gitconfig copy wasn't happening
+  "mounts": [
+    "source=${localEnv:HOME}/.gitconfig,target=/root/.gitconfig,type=bind,readonly",
+    // Host SSH agent (OrbStack/Docker Desktop socket): GitHub auth without copying private keys
+    "source=/run/host-services/ssh-auth.sock,target=/ssh-agent,type=bind",
+    "source=${localEnv:HOME}/.ssh/known_hosts,target=/root/.ssh/known_hosts,type=bind,readonly"
+  ],
+  "containerEnv": {
+    "SSH_AUTH_SOCK": "/ssh-agent"
+  }
   // "postCreateCommand": "pip install -r requirements.txt"
 }
